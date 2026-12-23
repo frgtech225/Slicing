@@ -9,6 +9,7 @@ import math
 import cadquery as cq
 
 # --- measured with calipers -------------------------------------------------
+LENGTH = 89.98         # overall, tip to tip; the ends are arcs of this diameter
 END_WIDTH = 41.49      # width across the corners
 WAIST = 31.81          # narrowest width
 RAIL_TOP = 6.03        # overall thickness at the side rails
@@ -18,7 +19,6 @@ HOLE_D = 10.8          # straw hole: 10.72 measured, plus a little for print shr
 CLIP_REACH = 13.5      # clip tip below the plate: 19.56 overall minus RAIL_TOP
 
 # --- estimated from the photos: CHECK THESE AGAINST THE OLD PART ------------
-LENGTH = 89.0          # overall, tip to tip; the ends are arcs of this diameter
 HOLE_X = 33.0          # straw hole centre from the middle of the plate
 CSK_D = 16.0           # straw hole chamfer, at the top face
 RAIL_W = 4.3           # width of each side rail

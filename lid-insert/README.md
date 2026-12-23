@@ -27,8 +27,8 @@ Brim on the clip.
 4. The original has two small bumps underneath. If yours feels loose without them, push
    a stub of 1.75 mm filament into each blind hole and trim it to stand 0.5 mm proud.
 
-Measured with calipers: end width, waist, both thicknesses, straw hole, clip width,
-clip reach. Estimated from photos: overall length (89), hub diameter (17.4), grip,
+Measured with calipers: overall length, end width, waist, both thicknesses, straw hole, clip width,
+clip reach. Estimated from photos: hub diameter (17.4), grip,
 straw hole position (33 from centre), rail width.
 
 ## One-piece version
